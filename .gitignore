@@ -29,8 +29,9 @@ setup-*.cjs
 seed-*.js
 seed-*.cjs
 
-# Vercel
+# Vercel & Netlify
 .vercel
+.netlify
 
 # Editor directories and files
 .vscode/*
